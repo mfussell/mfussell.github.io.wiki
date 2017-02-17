@@ -13,10 +13,10 @@ Custom tasks (non-npm) can be run using:
 grunt.loadTasks('bin/tasks');
 
 ###Using databases with Node
-**Sequelize **
+**Sequelize**
 - Best ORM for node
 
-**POSTgreSQL **
+**POSTgreSQL**
 - Performant and feature-rich
 - Works with Amazon RDS
 
